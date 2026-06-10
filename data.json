@@ -1,0 +1,24 @@
+[
+    {
+        "Emp_Id":"1",
+        "Emp_Name":"Santhosh",
+        "Emp_City":"Hyderabad"
+
+    },{
+        "Emp_Id":"2",
+        "Emp_Name":"RaviTeja",
+        "Emp_City":"Chennai"
+
+    },{
+        "Emp_Id":"3",
+        "Emp_Name":"Balu",
+        "Emp_City":"bangalore"
+
+    },{
+        "Emp_Id":"4",
+        "Emp_Name":"Ganna",
+        "Emp_City":"Mangalore"
+        
+    }
+
+]
